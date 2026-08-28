@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Consolу Entity Framework Core": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
