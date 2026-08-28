@@ -1,0 +1,1 @@
+# Consolу Entity Framework Core
